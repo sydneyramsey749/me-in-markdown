@@ -12,4 +12,4 @@ Sports, that I am engaged in is volleyball. I play volleyball, for Chatsworth Hi
  [This is some songs from my playlist](https://open.spotify.com/playlist/4bnt2qla3S2R7lmblq774B?si=GWmJECOwQLiaIFyHyKQTIQ)
 
  ## Photo Collage
- ![alt text](image.png)
+ ![alt text](image-1.png)
